@@ -67,7 +67,7 @@ Le résultat de cette exécution sera la première démonstration possible de or
 Se rapporter au sujet de projet pour les _livrables_ attendus.
 
 **Rappel.** 
-Il se terminera par un "retour" (feddback) organisé en quatre sections -- comme pour les rapports intermédiaires : 
+Il se terminera par un "retour" (feedback) organisé en quatre sections -- comme pour les rapports intermédiaires : 
 
 - en _quelques phrases_, qu'avez-vous appris ?
 - quelles difficultés avez-vous éventuellement rencontrées ?
