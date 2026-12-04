@@ -14,10 +14,13 @@ Vous disposez de deux semaines en autonomie pour réaliser ce projet.
 
 ## Contrôle de connaissance 
 
+_actualisé le 2 décembre 2026_
+
 En fin de semestre, votre travail est évaluée en deux temps :
-- lors d'un oral _individuel_ (semaine des examens fin décembre ou début janvier) dont les modalités pratiques seront précisées en fin de séquence (fin novembre) ; 
+- **15 janvier 2027** : oral _individuel_ dont les modalités pratiques (durée, support, horaire de passage) seront précisées en fin de séquence (mi décembre) ; 
 - par relecture du code de votre projet.
 
+**Dead-line de dépôt de votre projet :** lundi 11 janvier 2027, 8h00.
 
 ### Oral individuel : objectifs
 
@@ -61,13 +64,10 @@ Votre travail de projet est _un_ notebook.
 **Ce notebook doit pouvoir être excuté entièrement sans erreur, ni intervention de l'utilisateur ("Redemmarage du noyau et exécution de la totalité des cellules").**
 Le résultat de cette exécution sera la première démonstration possible de oral.
 
-Votre notebook commencera par :
+Se rapporter au sujet de projet pour les _livrables_ attendus.
 
-- une présentation synthétique de son organisation ;
-- la démarche que doit suivre un _utilisateur_ (pas vous) pour être exécuté sur d'autres exemples que celui de la démonstration ;
-- les éventuelles faiblesses ou problèmes non résolus du travail rendu.
-
-Il se terminera par un "rapport" organisé en quatre sections -- comme pour les rapports intermédiaires : 
+**Rappel.** 
+Il se terminera par un "retour" (feddback) organisé en quatre sections -- comme pour les rapports intermédiaires : 
 
 - en _quelques phrases_, qu'avez-vous appris ?
 - quelles difficultés avez-vous éventuellement rencontrées ?
@@ -79,10 +79,9 @@ Il se terminera par un "rapport" organisé en quatre sections -- comme pour les 
 1. Représentation et inspection d’images
 2. Transformations affines et composition
 3. Interpolation et transformation inverse
-4. Convolution et filtres
-5. DCT par blocs
-6. Quantification, MSE et PSNR
-7. Comparaison avec JPEG via Pillow
+4. Convolution et filtrage
+5. DCT
+6. Quantification et compression
 8. Finalisation et restitution
 
 Durée : 8 séances de 3 h, avec environ 2 h de travail personnel hebdomadaire.
@@ -94,9 +93,8 @@ Durée : 8 séances de 3 h, avec environ 2 h de travail personnel hebdomadaire.
 - `seance_03.ipynb` : rééchantillonnage et interpolation
 - `seance_04.ipynb` : convolution et filtrage
 - `seance_05.ipynb` : DCT
-- `seance_06.ipynb` : quantification et distorsion
-- `seance_07.ipynb` : JPEG réel et évaluation
-- `seance_08.ipynb` : validation et sujets de projet
+- `seance_06.ipynb` : quantification et compression
+- `sujet_projet.ipynb` : sujet de projet
 
 ## Installation et lancement de jupyter
 

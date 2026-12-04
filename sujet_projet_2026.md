@@ -59,3 +59,10 @@ La galerie devra comporter :
 
 1. Un notebook Jupyter exécutable et organisé, contenant les fonctions et leurs tests, les expériences documentées, les tableaux/mesures pertinent/e/s et une galerie significative.
 2. Une analyse finale argumentée : ce que vous observez, les tendances éventuelles, les cas qui contredisent ces tendances et les limites de votre indicateur.
+3. Un retour (feedback) sur ce travail de projet organisé en quatre sections -- comme pour les rapports intermédiaires : 
+
+- en _quelques phrases_, qu'avez-vous appris ?
+- quelles difficultés avez-vous éventuellement rencontrées ?
+- qu'avez vous aimé ou moins aimé dans cette série de séances ?
+- et des notes et commentaires libres.
+
