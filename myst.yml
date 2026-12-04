@@ -18,6 +18,8 @@ project:
     - file: seance_04.ipynb
     - file: seance_05.ipynb
     - file: seance_06.ipynb
+    - file: sujet_projet_2026.md
+    
 
 site:
   template: book-theme
