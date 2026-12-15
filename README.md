@@ -10,13 +10,14 @@ La démarche attendue est une recherche (par exemple via [wikipedia](fr.wikipedi
 Les notions abordées chaque semaine constituent une "étape" du projet global. 
 Un "livrable" d'étape est défini dans chaque notebook.
 Un sujet de projet sont proposés en fin du dernier notebook.
-Vous disposez de ~~deux~~quatre semaines en autonomie pour réaliser ce projet.
+Vous disposez de {del}`deux` quatre semaines en autonomie pour réaliser ce projet.
 
 ## Contrôle de connaissance 
 
 _actualisé le 2 décembre 2026_
 
 En fin de semestre, votre travail est évaluée en deux temps :
+
 - **15 janvier 2027** : oral _individuel_ dont les modalités pratiques (durée, support, horaire de passage) seront précisées en fin de séquence (mi décembre) ; 
 - par relecture du code de votre projet.
 
