@@ -89,6 +89,7 @@ Durée : 8 séances de 3 h, avec environ 2 h de travail personnel hebdomadaire.
 
 ## Supports
 
+- `seance_00.ipynb` : compléments utiles
 - `seance_01.ipynb` : images numériques et tableaux
 - `seance_02.ipynb` : transformations affines
 - `seance_03.ipynb` : rééchantillonnage et interpolation
